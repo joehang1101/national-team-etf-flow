@@ -43,7 +43,7 @@ python -X utf8 refresh.py --offline
 - `--fresh-retries 1`：滞后时额外等待150秒后重试，默认0，避免本机无提示长等。
 - `python -X utf8 -m unittest discover -s tests -v`：验证计算、交易日、离线链路和失败保留旧报表。
 
-页面中的“重新加载报表”只刷新浏览器，不会启动 Python。要取得新数据须运行脚本或等待 GitHub Actions。
+页面中的“立即更新”由仓库所有者授权后直接启动GitHub Actions采集，显示排队、采集、发布进度，确认发布后自动加载结果。“仅刷新网页”只读取已发布页面。首次授权与使用见 [网页一键更新](docs/网页一键更新.md)。
 
 ## 页面分层
 
@@ -69,6 +69,8 @@ python -X utf8 refresh.py --offline
 | `refresh.py` | 命令行入口与流程调度 |
 | `web_layout.py` / `feature_layout.py` / `assets/app.css` | 五页布局与统一视觉样式 |
 | `features.py` | 规模标准化、此前60日z、广度、结构、行情背景与描述性状态 |
+| `refresh_layout.py` / `assets/refresh-*.js` | 所有者授权、提交采集、进度和发布确认 |
+| `refresh_status.py` | 为本次Actions运行生成不含凭据的发布回执 |
 | `verify_history.py` | 全量历史来源核验与检查点 |
 | `fetch.py` / `compute.py` / `render.py` | 采集、汇总、网页渲染 |
 | `provenance.py` / `attribution.py` / `exports.py` | 来源修复、归因研究、CSV导出 |

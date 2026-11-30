@@ -4,6 +4,7 @@ from html import escape
 from pathlib import Path
 import os
 from feature_layout import signals_body, state_summary
+from refresh_layout import refresh_dialog
 
 
 NAV=[('index.html','市场概览','01'),('signals.html','状态与特征','02'),('flows.html','资金流明细','03'),('research.html','归因研究','04'),('quality.html','数据与方法','05')]
@@ -25,11 +26,12 @@ def frame(page,title,description,p,body,css,head_extra='',foot_extra=''):
     nav=''.join(f'<a href="{url}"'+(' aria-current="page"' if url==page else '')+f'><span class="nav-num">{n}</span>{label}</a>' for url,label,n in NAV)
     day=p['data_asof']; day=f'{day[:4]}-{day[4:6]}-{day[6:]}'
     script=(Path(__file__).parent/'assets/app.js').read_text(encoding='utf-8')
+    refresh_script='\n'.join((Path(__file__).parent/'assets'/name).read_text(encoding='utf-8') for name in ['refresh-client.js','refresh-ui.js'])
     return f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="dataset-fingerprint" content="{p.get('fingerprint','')}"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title} · ETF Flow</title><style>{css}</style>{head_extra}</head>
 <body><div class="frame"><aside class="sidebar"><a class="brand" href="index.html">ETF Flow<small>宽基资金观察</small></a><div class="nav-label">研究工作台</div><nav class="nav" aria-label="主导航">{nav}</nav><div class="side-foot"><a href="quality.html#downloads">下载研究数据</a>日终份额 · 公开净值<br>不代表未来涨跌预测</div></aside>
-<main class="content"><header class="page-head"><div><div class="eyebrow">国家队 ETF 观察 / {title}</div><h1>{title}</h1><p class="page-description">{description}</p></div><div class="head-meta">数据日期<b>{day}</b><button type="button" onclick="location.reload()" title="仅重载已生成网页，不启动数据采集">重新加载</button></div></header>
+<main class="content"><header class="page-head"><div><div class="eyebrow">国家队 ETF 观察 / {title}</div><h1>{title}</h1><p class="page-description">{description}</p></div><div class="head-meta">数据日期<b>{day}</b><div class="refresh-controls"><button type="button" data-start-refresh title="由仓库所有者授权，立即启动后台采集">立即更新</button><button type="button" class="text-button" data-reload-page title="只加载已经发布的网页">仅刷新网页</button></div></div></header><p id="refresh-feedback" class="refresh-feedback" role="status" aria-live="polite"></p>
 <div class="scope"><strong>观察口径</strong> · ETF 全市场净申赎不等于国家队买卖。统计异常与交易主体识别分别呈现。</div>{body}
-<footer class="page-foot">数据日 <b>{p['data_asof']}</b> · 报表更新时间 <b>{escape(p['updated'])}</b>（北京时间） · 日终估算，非盘中资金流。<br>缺失值不等于零；来源修订会影响历史结果。<a href="quality.html">查看覆盖、证据和方法限制</a>。</footer></main></div><script>{script}</script>{foot_extra}</body></html>'''
+<footer class="page-foot">数据日 <b>{p['data_asof']}</b> · 报表更新时间 <b>{escape(p['updated'])}</b>（北京时间） · 日终估算，非盘中资金流。<br>缺失值不等于零；来源修订会影响历史结果。<a href="quality.html">查看覆盖、证据和方法限制</a>。</footer></main></div>{refresh_dialog()}<script>{script}</script><script>{refresh_script}</script>{foot_extra}</body></html>'''
 
 
 def kpis(p):
@@ -97,7 +99,7 @@ def write_pages(p, cards, bars, legacy_css, echarts, kline_js, report):
     quality=f'''<div class="kpis"><div class="kpi"><div class="lb">已有份额记录 · 官方来源</div><div class="vl">{percent:.1f}%</div><div class="tg muted">{official:,}/{total:,} 条</div></div><div class="kpi"><div class="lb">来源待核验日期</div><div class="vl">{p.get('lineage',{}).get('pending_dates',0):,}</div><div class="tg muted">仅指已有记录，非所有潜在缺口</div></div><div class="kpi"><div class="lb">最新日可计算</div><div class="vl">{q['latest_complete']}/{q['target_count']}</div><div class="tg muted">两日官方份额 {q.get('official_latest',0)}/{q['target_count']}</div></div></div>
 <section class="card"><h2>核验结果与可用性</h2><div class="insight"><strong>来源核验与数据完整性分别检查</strong><p>官方核验只覆盖已有记录及此次取得的有效日期，成立前、未取得的净值、疑似折算等仍保留为空。历史样本数随基金存续和数据可得性变化。当前历史净申赎可计算 {valid_flows:,} 条，疑似折算 {status_counts.get('possible_split',0)} 条留空待核验。</p></div><div class="insight"><strong>目前为修订数据集</strong><p>份额可追溯到官方，但尚无完整首次发布时间与逐次不可覆盖快照；不能直接当作严格时点回测集。</p></div><div class="insight"><strong>缺失与来源</strong><p>最新缺失代码：{escape('、'.join(q.get('missing_latest',[])) or '无')}。K线可用 {q.get('kline_coverage',0)}/{len(p['dates'])} 日。MSCI中国A50图表使用560050价格代理。</p></div></section>
 <section class="card" id="downloads"><h2>下载研究数据</h2><div class="downloads">'''+''.join(f'<a href="data/{name}">{label}<small>{desc}</small></a>' for name,label,desc in downloads)+'''</div></section>
-<section class="card"><h2>计算与判定方法</h2><details class="method"><summary>净申赎怎样计算？</summary><p>（当日总份额－上一交易日总份额）× 当日单位净值。缺少相邻交易日份额或当日净值时留空。数据来自上交所、深交所与天天基金。</p></details><details class="method"><summary>折算与历史修复怎样处理？</summary><p>确认公告按折算因子计算真实申赎；无公告的疑似折算留空待核验。官方记录可覆盖兜底或未知来源，旧日期修复不受12天窗口限制。</p></details><details class="method"><summary>统计异常怎样变为归因判断？</summary><p>至少3只已审查代理、20个此前训练样本，最多60个样本拟合共同因子。异常需结合拟合解释力、残差分位、剔除对照后的方向稳健性与持有人披露；没有干净对照时不能提高机构归因证据等级。</p></details><details class="method"><summary>更新与数据延迟</summary><p>页面重新加载不触发采集。GitHub Actions按配置时间采集并发布；公共接口可能晚发布或失败。请同时看数据日期、官方来源和覆盖数。</p></details></section>'''
+<section class="card"><h2>计算与判定方法</h2><details class="method"><summary>净申赎怎样计算？</summary><p>（当日总份额－上一交易日总份额）× 当日单位净值。缺少相邻交易日份额或当日净值时留空。数据来自上交所、深交所与天天基金。</p></details><details class="method"><summary>折算与历史修复怎样处理？</summary><p>确认公告按折算因子计算真实申赎；无公告的疑似折算留空待核验。官方记录可覆盖兜底或未知来源，旧日期修复不受12天窗口限制。</p></details><details class="method"><summary>统计异常怎样变为归因判断？</summary><p>至少3只已审查代理、20个此前训练样本，最多60个样本拟合共同因子。异常需结合拟合解释力、残差分位、剔除对照后的方向稳健性与持有人披露；没有干净对照时不能提高机构归因证据等级。</p></details><details class="method"><summary>更新与数据延迟</summary><p>点击“立即更新”，由仓库所有者授权后启动采集，页面显示进度并在发布完成后自动加载；“仅刷新网页”只读取已有结果。GitHub Actions也按配置时间采集；公共接口可能晚发布或失败，成功采集时数据日期也可能保持不变。请同时看数据日期、官方来源和覆盖数。</p></details></section>'''
     pages={
         'index.html':frame('index.html','市场概览','先看当日方向，再进入明细与证据。',p,overview,css),
         'signals.html':frame('signals.html','状态与特征','先看状态，再核对强度、广度、结构、逆势、持续性、背景和对照。',p,signals_body(p),css),

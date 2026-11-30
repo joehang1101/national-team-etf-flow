@@ -16,7 +16,7 @@ if ($LASTEXITCODE -ne 0) { throw 'Remote main has advanced. Review and merge rem
 # Stage only the project files prepared for this release.
 $releaseFiles = @('.github/workflows/daily-refresh.yml', '.gitignore', 'README.md',
     'refresh.py', 'fetch.py', 'compute.py', 'render.py', 'runtime.py', 'universe.py',
-    'provenance.py', 'attribution.py', 'exports.py', 'web_layout.py', 'features.py', 'feature_layout.py', 'verify_history.py', 'config', 'data',
+    'provenance.py', 'attribution.py', 'exports.py', 'web_layout.py', 'features.py', 'feature_layout.py', 'refresh_layout.py', 'refresh_status.py', 'verify_history.py', 'config', 'data',
     'calculations.py', 'requirements.txt', 'serve.py', 'start.ps1',
     'update_and_push.ps1', 'publish.ps1', 'assets', 'docs', 'tests', 'index.html', 'signals.html', 'flows.html', 'research.html', 'quality.html',
     '_etf_shares_cache.json', '_nav_cache.json', '_kline_cache.json',

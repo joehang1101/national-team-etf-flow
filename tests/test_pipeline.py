@@ -61,6 +61,11 @@ class PipelineTests(unittest.TestCase):
                 self.assertEqual(len(soup.select('nav.nav a[aria-current="page"]')),1)
                 for link in soup.select('nav.nav a'):
                     self.assertTrue((root/link['href']).exists())
+                self.assertIsNotNone(soup.select_one('[data-start-refresh]'))
+                self.assertIsNotNone(soup.select_one('dialog#refresh-dialog input[type=password]'))
+                self.assertEqual(soup.select_one('#refresh-form')['method'],'dialog')
+                self.assertNotIn('name',soup.select_one('#refresh-token').attrs)
+                self.assertIsNotNone(soup.select_one('[data-reload-page]'))
             self.assertNotIn('id="signals"',html)
             self.assertNotIn('id="klnBox"',html)
             self.assertIn('klnBox',(root/'flows.html').read_text(encoding='utf-8'))

@@ -72,6 +72,8 @@ table{width:100%;border-collapse:collapse;font-size:13px}th{font-size:11px;color
 .state-summary{background:linear-gradient(120deg,#edf3ff,#fff);border-color:#ceddf7;padding:26px}.state-summary h2{font-size:25px;margin:5px 0}.state-facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;padding:17px 0;border-top:1px solid #dae3f3;border-bottom:1px solid #dae3f3;margin:18px 0}.state-facts span{display:block;color:var(--mut);font-size:11px}.state-facts b{display:block;font-size:20px;letter-spacing:-.5px;margin-top:5px;font-variant-numeric:tabular-nums}.state-facts small{font-size:12px;font-weight:500;color:var(--mut);white-space:nowrap}.feature-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 22px}.feature-card h2{font-size:21px;margin:12px 0}.feature-card details{border-top:1px solid var(--line);padding-top:13px;margin-top:16px;font-size:12px}.feature-card summary{cursor:pointer;color:var(--accent)}.feature-card details p{font-size:12px}.feature-card:last-child{grid-column:1/-1}.feature-card table{font-size:12px}.feature-card th,.feature-card td{padding:9px 8px}
 @media(max-width:1080px){.state-facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:720px){.feature-grid{grid-template-columns:1fr}.feature-card:last-child{grid-column:auto}.state-summary{padding:20px}.state-summary h2{font-size:22px}.state-facts{gap:14px 9px}.state-facts b{font-size:18px}.state-summary>.section-head{align-items:flex-start}.state-summary>.section-head a{white-space:nowrap;font-size:11px}.state-facts small{display:block}}
+.refresh-controls{display:flex;gap:8px;justify-content:flex-end;align-items:center}.head-meta .text-button{border:0;background:transparent;color:var(--accent);font-size:12px;padding:5px 2px}.head-meta [data-start-refresh]{background:var(--accent);border-color:var(--accent);color:#fff;font-size:14px;padding:7px 14px}.head-meta button:disabled,.refresh-dialog button:disabled{opacity:.6;cursor:wait}.refresh-feedback:empty{display:none}.refresh-feedback{font-size:14px;padding:12px 16px;border:1px solid #dce6fb;background:#edf3ff;color:#2855a1;border-radius:9px;margin:0 0 20px}.refresh-feedback[data-error=true],#refresh-dialog-status[data-error=true]{color:#a43c32;background:#fff3f0}.refresh-dialog{width:min(560px,calc(100vw - 40px));max-height:85vh;overflow:auto;border:1px solid var(--line);border-radius:16px;padding:25px;color:var(--ink);box-sizing:border-box;box-shadow:0 25px 90px #13223e40}.refresh-dialog::backdrop{background:#14203970}.refresh-dialog h2{font-size:22px;margin:0}.refresh-dialog p,.refresh-help{font-size:14px;line-height:1.8;color:var(--mut)}.refresh-help{padding-left:22px}.refresh-help li{margin:9px 0;overflow-wrap:anywhere}.refresh-dialog label{display:block;font-size:14px}.refresh-dialog input[type=password]{box-sizing:border-box;width:100%;font:inherit;font-size:14px;margin:8px 0 12px;padding:11px 12px;border:1px solid var(--line);border-radius:8px}.refresh-dialog .refresh-remember{display:flex;align-items:flex-start;gap:8px;font-size:13px}.refresh-remember input{margin-top:5px}.refresh-buttons{display:flex;gap:12px;margin-top:16px}.primary-button,.quiet-button{border-radius:8px;padding:9px 14px;cursor:pointer;font-size:14px}.primary-button{background:var(--accent);color:#fff;border:1px solid var(--accent)}.quiet-button{background:#fff;color:var(--mut);border:1px solid var(--line)}.refresh-dialog .small{font-size:12px}.refresh-steps{display:grid;grid-template-columns:repeat(3,1fr);list-style:none;padding:0;gap:8px;margin:24px 0 14px;font-size:13px}.refresh-steps li{background:#f2f5fa;color:var(--mut);padding:9px 6px;border-radius:7px;text-align:center}.refresh-steps [data-state=current]{background:#e8f0ff;color:var(--accent);font-weight:650}.refresh-steps [data-state=done]{background:#eaf7f2;color:#237a5b}.refresh-dialog #refresh-dialog-status{padding:10px 0;margin:6px 0}.refresh-dialog [hidden]{display:none}
+@media(max-width:480px){.refresh-controls{justify-content:flex-start;margin-top:8px}.refresh-dialog{padding:20px}.refresh-buttons{flex-wrap:wrap}.refresh-steps{font-size:12px}}
 @media(min-width:1600px){.content{padding-top:36px}.sidebar{padding-top:38px}}
 @media(max-width:1080px){.frame{grid-template-columns:185px minmax(0,1fr)}.sidebar{padding:26px 12px}.content{padding:24px 22px}.grid-two,.grid-equal{grid-template-columns:1fr}.downloads{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-side{max-width:190px}.hero-value{font-size:38px}}
 @media(max-width:720px){.frame{display:block}.sidebar{height:auto;position:sticky;z-index:20;padding:12px 16px;display:block;border-right:0;border-bottom:1px solid var(--line)}.brand{font-size:17px}.brand small,.nav-label,.side-foot{display:none}.nav{display:flex;gap:5px;margin-top:10px;overflow:auto}.nav a{padding:7px 10px;font-size:12px;white-space:nowrap}.nav-num{display:none}.content{padding:20px 14px 30px}.page-head{align-items:flex-start;gap:12px;margin-bottom:18px}h1{font-size:23px}.head-meta{font-size:10px}.head-meta button{font-size:11px}.page-description{font-size:12px}.scope{padding:10px 12px}.kpis{gap:9px}.kpi{padding:12px 10px}.kpi .vl{font-size:20px}.kpi .lb{font-size:10px}.hero{padding:21px}.hero-row{display:block}.hero-side{max-width:none;text-align:left;margin-top:18px}.hero-side b{display:inline;font-size:16px;margin-right:10px}.hero-value{font-size:38px}.card{padding:17px;border-radius:11px}.grid-two,.grid-equal{gap:0}.downloads{grid-template-columns:1fr 1fr;gap:8px}.downloads a{padding:12px}.toolbar input{min-width:0;width:100%}td{padding:11px 9px}.table-scroll{max-height:540px}.page-head .eyebrow{font-size:10px}}
@@ -79,7 +81,7 @@ table{width:100%;border-collapse:collapse;font-size:13px}th{font-size:11px;color
 @media(max-width:480px){.kpis{grid-template-columns:1fr 1fr}.kpi:last-child:nth-child(3){grid-column:1/-1}.page-head{display:block}.head-meta{text-align:left;margin-top:12px}.head-meta b{display:inline;margin:0 12px 0 5px}.head-meta button{margin-top:0}}
 </style></head>
 <body><div class="frame"><aside class="sidebar"><a class="brand" href="index.html">ETF Flow<small>宽基资金观察</small></a><div class="nav-label">研究工作台</div><nav class="nav" aria-label="主导航"><a href="index.html" aria-current="page"><span class="nav-num">01</span>市场概览</a><a href="signals.html"><span class="nav-num">02</span>状态与特征</a><a href="flows.html"><span class="nav-num">03</span>资金流明细</a><a href="research.html"><span class="nav-num">04</span>归因研究</a><a href="quality.html"><span class="nav-num">05</span>数据与方法</a></nav><div class="side-foot"><a href="quality.html#downloads">下载研究数据</a>日终份额 · 公开净值<br>不代表未来涨跌预测</div></aside>
-<main class="content"><header class="page-head"><div><div class="eyebrow">国家队 ETF 观察 / 市场概览</div><h1>市场概览</h1><p class="page-description">先看当日方向，再进入明细与证据。</p></div><div class="head-meta">数据日期<b>2026-11-27</b><button type="button" onclick="location.reload()" title="仅重载已生成网页，不启动数据采集">重新加载</button></div></header>
+<main class="content"><header class="page-head"><div><div class="eyebrow">国家队 ETF 观察 / 市场概览</div><h1>市场概览</h1><p class="page-description">先看当日方向，再进入明细与证据。</p></div><div class="head-meta">数据日期<b>2026-11-27</b><div class="refresh-controls"><button type="button" data-start-refresh title="由仓库所有者授权，立即启动后台采集">立即更新</button><button type="button" class="text-button" data-reload-page title="只加载已经发布的网页">仅刷新网页</button></div></div></header><p id="refresh-feedback" class="refresh-feedback" role="status" aria-live="polite"></p>
 <div class="scope"><strong>观察口径</strong> · ETF 全市场净申赎不等于国家队买卖。统计异常与交易主体识别分别呈现。</div><section class="card state-summary" aria-labelledby="state-title"><div class="section-head"><div><div class="eyebrow">当前状态 · 26只候选，不含A500对照</div><h2 id="state-title">连续净流入</h2></div><a href="signals.html">查看七类特征 →</a></div><p>21/26只净流入；中证全指当日+5.97%；5日平均相对流量低于20日；交易主体及策略有效性尚未确认。</p><div class="state-facts"><div><span>候选池当日净申赎</span><b>+376.42 亿</b></div><div><span>规模标准化强度</span><b>+3.22% <small>z +0.72</small></b></div><div><span>净流入广度</span><b>21/26 <small>只</small></b></div><div><span>中证全指当日</span><b>+5.97%</b></div></div><p>连续至少3个完整交易日净流入；继续结合短长均值与市场背景观察。</p><p class="small">覆盖 26/26 · 状态规则用于观察仓位节奏，不生成买卖价或收益预测。交易主体未确认。</p></section><div class="pill-row"><span class="pill ">34/34 只可计算</span><span class="pill ">数据滞后</span></div><div class="kpis"><div class="kpi"><div class="lb">最新交易日</div><div class="vl pos">+422.64</div><div class="tg muted">亿元 · 全观察池（含A500对照）已覆盖合计</div></div><div class="kpi"><div class="lb">近一周 · 5日</div><div class="vl pos">+1,051.07</div><div class="tg muted">亿元 · 全观察池（含A500对照）已覆盖合计</div></div><div class="kpi"><div class="lb">近一月 · 21日</div><div class="vl pos">+4,680.45</div><div class="tg muted">亿元 · 全观察池（含A500对照）已覆盖合计</div></div></div><div class="grid-two"><section class="card"><div class="section-head"><h2>每日申赎方向</h2><a href="flows.html">查看走势与明细 →</a></div><p class="small muted">近21个交易日 · 全观察池（含A500对照）· 亿元</p><div class="bars"><div class="col" title="2026-10-30 +220.02亿">
           <div class="bwrap"><div class="bar pos" style="height:24.4%"></div></div>
           <div class="dt">10-30</div></div><div class="col" title="2026-11-02 +487.84亿">
@@ -124,7 +126,10 @@ table{width:100%;border-collapse:collapse;font-size:13px}th{font-size:11px;color
           <div class="bwrap"><div class="bar pos" style="height:46.8%"></div></div>
           <div class="dt">11-27</div></div></div></section><section class="card"><div class="section-head"><h2>指数方向</h2><a href="flows.html#categories">全部类别 →</a></div><div class="category-line"><span>中证1000</span><b class="pos">+205.99 亿</b></div><div class="category-line"><span>沪深300</span><b class="pos">+93.23 亿</b></div><div class="category-line"><span>中证500</span><b class="pos">+90.59 亿</b></div><div class="category-line"><span>中证A500</span><b class="pos">+46.22 亿</b></div><div class="category-line"><span>科创板50</span><b class="neg">-40.16 亿</b></div><div class="category-line"><span>创业板</span><b class="pos">+20.14 亿</b></div></section></div>
 <div class="grid-equal"><section class="card"><div class="section-head"><h2>归因研究摘要</h2><a href="research.html">打开研究页 →</a></div><div class="big-stat">3 <span class="small muted">只出现增量偏离</span></div><p>26/26 只具备因子估计结果。当前对照仅用于共同情绪调整，机构身份归因仍受限制。</p><div class="insight"><strong>先看异常，再看它是否稳健</strong><p>研究页列出历史异常分位、拟合解释力和剔除单只对照后的残差区间。</p></div></section><section class="card"><div class="section-head"><h2>历史核验进度</h2><a href="quality.html">查看记录 →</a></div><div class="big-stat">100.0%</div><p>已有份额记录的官方来源覆盖</p><div class="progress"><span style="width:100.00%"></span></div><p>36,661/36,661 条已有记录已核验；来源待核验日期 0 个。数据可得性缺口另行标记。</p></section></div>
-<footer class="page-foot">数据日 <b>20261127</b> · 报表更新时间 <b>2026-11-30 22:24</b>（北京时间） · 日终估算，非盘中资金流。<br>缺失值不等于零；来源修订会影响历史结果。<a href="quality.html">查看覆盖、证据和方法限制</a>。</footer></main></div><script>document.querySelectorAll('[data-filter-table]').forEach(function(input){
+<footer class="page-foot">数据日 <b>20261127</b> · 报表更新时间 <b>2026-11-30 22:24</b>（北京时间） · 日终估算，非盘中资金流。<br>缺失值不等于零；来源修订会影响历史结果。<a href="quality.html">查看覆盖、证据和方法限制</a>。</footer></main></div><dialog id="refresh-dialog" class="refresh-dialog" aria-labelledby="refresh-title" aria-describedby="refresh-description"><div class="section-head"><h2 id="refresh-title">授权并更新数据</h2><button type="button" class="quiet-button" data-close-refresh aria-label="关闭更新窗口">关闭</button></div><p id="refresh-description">仅仓库所有者joehang1101可启动采集。首次使用创建一个本项目专用的GitHub授权令牌。</p>
+<ol class="refresh-help"><li><a href="https://github.com/settings/personal-access-tokens/new?name=ETF%20Flow%20Update&description=Start%20ETF%20data%20refresh%20only&target_name=joehang1101&expires_in=30&actions=write" target="_blank" rel="noopener noreferrer">打开GitHub创建更新授权</a>，确认Resource owner为joehang1101。</li><li>Repository access选择<strong>Only select repositories</strong>，仅选<strong>national-team-etf-flow</strong>。</li><li>确认Actions为<strong>Read and write</strong>，点击Generate token，复制令牌并填入下方。</li></ol>
+<form id="refresh-form" method="dialog"><label for="refresh-token">本项目更新授权令牌</label><input id="refresh-token" type="password" autocomplete="off" spellcheck="false" autocapitalize="none" placeholder="粘贴GitHub刚生成的令牌" required><label class="refresh-remember"><input id="refresh-remember" type="checkbox">仅在当前标签页记住授权，关闭标签页后清除</label><p class="small muted">令牌只发送给GitHub API，不会写入公开网页、仓库或网址。未勾选时，重新加载后需再次授权。</p><div class="refresh-buttons"><button id="refresh-submit" type="submit" class="primary-button">授权并立即采集</button><button type="button" class="quiet-button" data-forget-refresh>清除授权</button></div></form>
+<ol class="refresh-steps" aria-label="更新进度"><li data-refresh-step data-state="pending">等待运行</li><li data-refresh-step data-state="pending">采集与计算</li><li data-refresh-step data-state="pending">发布网页</li></ol><p id="refresh-dialog-status" role="status" aria-live="polite">通常需要几分钟。采集完成也可能没有新的完整交易日数据。</p><a id="refresh-task-link" href="https://github.com/joehang1101/national-team-etf-flow/actions" target="_blank" rel="noopener noreferrer" hidden>查看本次后台任务</a><p class="small muted">关闭窗口不会取消后台任务。完成后将自动加载发布结果。</p></dialog><script>document.querySelectorAll('[data-filter-table]').forEach(function(input){
   var table=document.getElementById(input.dataset.filterTable);
   if(!table)return;
   var select=document.querySelector('[data-signal-table="'+table.id+'"]');
@@ -141,4 +146,231 @@ table{width:100%;border-collapse:collapse;font-size:13px}th{font-size:11px;color
   if(select)select.addEventListener('change',update);
   update();
 });
+</script><script>/* Owner-authorized GitHub Actions client. Credentials go only to api.github.com. */
+(function(root,factory){
+  if(typeof module==='object'&&module.exports)module.exports=factory();
+  else root.ETFFlowRefresh=factory();
+})(typeof globalThis!=='undefined'?globalThis:this,function(){
+  'use strict';
+  var REPO='joehang1101/national-team-etf-flow';
+  var WORKFLOW='daily-refresh.yml';
+  var API='https://api.github.com';
+  var BASE='/repos/'+REPO;
+  var WORKFLOW_PATH=BASE+'/actions/workflows/'+WORKFLOW;
+  var ACTIONS_URL='https://github.com/'+REPO+'/actions/workflows/'+WORKFLOW;
+  function issue(code,message){var e=new Error(message);e.code=code;return e;}
+  function create(options){
+    options=options||{};
+    var request=options.fetch||globalThis.fetch.bind(globalThis);
+    var pause=options.sleep||function(ms){return new Promise(function(resolve){setTimeout(resolve,ms);});};
+    var clock=options.now||Date.now;
+    var notify=options.onProgress||function(){};
+    var current=null;
+    var pollMs=options.pollMs===undefined?12000:options.pollMs;
+    var maxMs=options.maxMs===undefined?30*60*1000:options.maxMs;
+    var statusURL=options.statusURL;
+    function network(url,config){
+      config=config||{};
+      if(globalThis.AbortSignal&&globalThis.AbortSignal.timeout)config.signal=globalThis.AbortSignal.timeout(30000);
+      return request(url,config);
+    }
+    function emit(stage,message,run){notify({stage:stage,message:message,runId:run&&run.id,runURL:run?'https://github.com/'+REPO+'/actions/runs/'+run.id:ACTIONS_URL});}
+    async function api(path,token,method,body){
+      var headers={'Accept':'application/vnd.github+json','X-GitHub-Api-Version':'2026-03-10'};
+      if(token)headers.Authorization='Bearer '+token;
+      if(body)headers['Content-Type']='application/json';
+      var response;
+      try{response=await network(API+path,{method:method||'GET',headers:headers,body:body?JSON.stringify(body):undefined,cache:'no-store',credentials:'omit',redirect:'error'});}
+      catch(e){throw issue('network',method==='POST'?'请求结果尚未确认，请先查看任务记录，避免重复启动。':'无法连接GitHub，请检查网络后再试。');}
+      if(response.status===401)throw issue('auth','更新授权已过期或无效，请重新输入授权令牌。');
+      if(response.status===403||response.status===429){
+        if(response.status===429||response.headers.get('x-ratelimit-remaining')==='0')throw issue('rate','GitHub请求频率受限，请稍后重试或打开任务记录。');
+        throw issue('permission','授权权限不足：请只选择本项目，并授予Actions的Read and write权限。');
+      }
+      if(response.status===404)throw issue('missing','未找到更新任务，或此授权无法访问本项目。');
+      if(!response.ok)throw issue('github','GitHub未能处理本次请求（'+response.status+'），请查看任务记录。');
+      return response.status===204?null:response.json();
+    }
+    function validRun(run){return run&&Number.isSafeInteger(run.id)&&run.id>0;}
+    function requestID(){
+      if(options.requestId)return options.requestId();
+      if(globalThis.crypto&&globalThis.crypto.randomUUID)return globalThis.crypto.randomUUID();
+      return String(clock())+'-'+Math.random().toString(36).slice(2);
+    }
+    async function findDispatched(token,id,started){
+      for(var n=0;n<12;n++){
+        var list=await api(WORKFLOW_PATH+'/runs?branch=main&event=workflow_dispatch&per_page=20',token);
+        var run=(list.workflow_runs||[]).find(function(r){return r.display_title==='网页更新 '+id&&Date.parse(r.created_at)>=started-60000;});
+        if(validRun(run))return run;
+        await pause(pollMs);
+      }
+      throw issue('unlinked','GitHub已接受更新请求，但尚未取得任务编号。请查看任务记录，不要重复提交。');
+    }
+    async function waitForPublication(run){
+      emit('publishing','采集任务已完成，正在确认新版网页已发布。',run);
+      for(var n=0;n<24;n++){
+        try{
+          var url=new URL(statusURL);
+          url.searchParams.set('run',String(run.id));url.searchParams.set('_',String(clock()));
+          var response=await network(url.href,{cache:'no-store',credentials:'omit'});
+          if(response.ok){
+            var status=await response.json();
+            if(String(status.run_id)===String(run.id)&&status.schema_version===1&&/^\d{8}$/.test(status.data_asof)){
+              var manifestURL=new URL('manifest.json',statusURL);
+              manifestURL.searchParams.set('_',String(clock()));
+              var manifestResponse=await network(manifestURL.href,{cache:'no-store',credentials:'omit'});
+              if(manifestResponse.ok){
+                var manifest=await manifestResponse.json();
+                if(manifest.data_asof===status.data_asof&&manifest.snapshot_fingerprint===status.fingerprint){
+                  emit('complete',status.message,run);return {run:run,status:status};
+                }
+              }
+            }
+          }
+        }catch(e){/* Publication can reach different CDN edges at different times. */}
+        await pause(5000);
+      }
+      throw issue('publication','后台任务成功，但尚未确认网页缓存已更新。请稍后使用“仅刷新网页”或查看任务记录。');
+    }
+    async function watch(run,token){
+      var deadline=clock()+maxMs;
+      while(clock()<deadline){
+        var data=await api(BASE+'/actions/runs/'+run.id,token);
+        if(data.status==='completed'){
+          if(data.conclusion!=='success')throw issue('failed','本次更新未完成（'+data.conclusion+'），已发布的数据继续保留。请查看任务记录。');
+          return waitForPublication(run);
+        }
+        if(data.status==='queued'||data.status==='waiting'||data.status==='pending'||data.status==='requested'){
+          emit('queued','更新已提交，正在等待GitHub开始运行；请勿重复点击。',run);
+        }else{
+          var jobs=await api(BASE+'/actions/runs/'+run.id+'/jobs',token);
+          var steps=(jobs.jobs||[]).reduce(function(all,j){return all.concat(j.steps||[]);},[]);
+          var publishing=steps.some(function(s){return /准备仅含网页|配置 GitHub Pages|上传网页|发布网页/.test(s.name)&&(s.status==='in_progress'||s.status==='completed');});
+          emit(publishing?'publishing':'collecting',publishing?'采集计算已结束，正在发布网页。':'正在采集份额、净值和行情并重新计算，通常需要几分钟。',run);
+        }
+        await pause(pollMs);
+      }
+      throw issue('timeout','已停止等待，后台任务可能仍在运行。请查看任务记录，不必再次提交。');
+    }
+    async function startWork(token){
+      if(!token||!token.trim())throw issue('auth','请输入本项目的GitHub更新授权令牌。');
+      token=token.trim();
+      emit('authorizing','正在核对仓库所有者授权。');
+      var owner=await api('/user',token);
+      if(typeof owner.login!=='string'||owner.login.toLowerCase()!=='joehang1101')throw issue('owner','此按钮仅供仓库所有者joehang1101授权使用。');
+      var list=await api(WORKFLOW_PATH+'/runs?branch=main&per_page=20',token);
+      var existing=(list.workflow_runs||[]).find(function(r){return r.status!=='completed'&&(r.event==='schedule'||(r.event==='workflow_dispatch'&&r.display_title.startsWith('网页更新 ')));});
+      if(validRun(existing))return watch(existing,token);
+      var id=requestID(),started=clock();
+      emit('queued','正在提交一次新的采集任务。');
+      var dispatched=await api(WORKFLOW_PATH+'/dispatches',token,'POST',{ref:'main',inputs:{refresh_data:true,request_id:id}});
+      var run=dispatched&&Number.isSafeInteger(dispatched.workflow_run_id)?{id:dispatched.workflow_run_id}:null;
+      if(!validRun(run))run=await findDispatched(token,id,started);
+      return watch(run,token);
+    }
+    function single(work){
+      if(current)return current;
+      current=work().finally(function(){current=null;});
+      return current;
+    }
+    return {start:function(token){return single(function(){return startWork(token);});},
+      resume:function(runId,token){return single(function(){var run={id:Number(runId)};if(!validRun(run))throw issue('invalid','任务编号无效。');return watch(run,token||'');});},
+      isRunning:function(){return !!current;}};
+  }
+  return {create:create,actionsURL:ACTIONS_URL};
+});
+
+(function(){
+  'use strict';
+  var button=document.querySelector('[data-start-refresh]');
+  if(!button||!window.ETFFlowRefresh)return;
+  var dialog=document.getElementById('refresh-dialog');
+  var form=document.getElementById('refresh-form');
+  var input=document.getElementById('refresh-token');
+  var remember=document.getElementById('refresh-remember');
+  var status=document.getElementById('refresh-feedback');
+  var detail=document.getElementById('refresh-dialog-status');
+  var submit=document.getElementById('refresh-submit');
+  var task=document.getElementById('refresh-task-link');
+  var tokenKey='etf-flow-owner-token-v1';
+  var stateKey='etf-flow-refresh-state-v1';
+  var noteKey='etf-flow-refresh-note-v1';
+  var token='';
+  function load(key){try{return sessionStorage.getItem(key);}catch(e){return null;}}
+  function save(key,value){try{sessionStorage.setItem(key,value);return true;}catch(e){return false;}}
+  function remove(key){try{sessionStorage.removeItem(key);}catch(e){}}
+  function message(text,failed){status.textContent=text;detail.textContent=text;status.dataset.error=failed?'true':'false';detail.dataset.error=failed?'true':'false';}
+  function setBusy(busy){button.disabled=busy;submit.disabled=busy;input.disabled=busy;remember.disabled=busy;form.hidden=busy;dialog.querySelector('.refresh-help').hidden=busy;button.textContent=busy?'更新进行中…':'立即更新';}
+  function progress(p){
+    message(p.message,false);
+    task.href=p.runURL;task.hidden=!p.runId;
+    if(p.runId)save(stateKey,JSON.stringify({runId:p.runId,startedAt:Date.now()}));
+    var order=['queued','collecting','publishing'];
+    var index=p.stage==='complete'?3:order.indexOf(p.stage);
+    dialog.querySelectorAll('[data-refresh-step]').forEach(function(el,i){el.dataset.state=i<index?'done':i===index?'current':'pending';});
+  }
+  var client=window.ETFFlowRefresh.create({fetch:window.fetch.bind(window),
+    statusURL:new URL('data/refresh_status.json',window.location.href).href,onProgress:progress});
+  function show(){
+    if(!dialog.open){if(typeof dialog.showModal==='function')dialog.showModal();else dialog.setAttribute('open','');}
+    if(!token)input.focus();
+  }
+  function close(){input.value='';if(typeof dialog.close==='function')dialog.close();else dialog.removeAttribute('open');}
+  function finish(result){
+    remove(stateKey);
+    save(noteKey,result.status.message);
+    message(result.status.message,false);
+    var url=new URL(window.location.href);url.searchParams.set('refresh_run',String(result.run.id));
+    window.location.replace(url.href);
+  }
+  function failed(error){
+    if(error.code==='auth'||error.code==='owner'||error.code==='permission'){
+      token='';remove(tokenKey);remember.checked=false;
+    }
+    if(error.code!=='network'&&error.code!=='rate')remove(stateKey);
+    message(error.code?error.message:'暂时无法完成更新，请查看任务记录后重试。',true);
+    show();
+  }
+  async function run(resumeId){
+    if(client.isRunning())return;
+    if(!resumeId)show();
+    setBusy(true);
+    try{finish(resumeId?await client.resume(resumeId,token):await client.start(token));}
+    catch(error){failed(error);}
+    finally{setBusy(false);}
+  }
+  button.addEventListener('click',function(){
+    if(window.location.protocol!=='https:'&&window.location.hostname!=='localhost'&&window.location.hostname!=='127.0.0.1'){
+      message('请在已上线的HTTPS网页中使用立即更新。',true);return;
+    }
+    if(token){run();return;}
+    show();
+  });
+  form.addEventListener('submit',function(event){
+    event.preventDefault();
+    if(client.isRunning())return;
+    token=input.value.trim();input.value='';
+    if(!token){message('请输入刚在GitHub生成的本项目授权令牌。',true);input.focus();return;}
+    if(remember.checked){
+      if(!save(tokenKey,token)){remember.checked=false;message('浏览器未允许标签页存储，本次授权仅在当前页面有效。',false);}
+    }else remove(tokenKey);
+    run();
+  });
+  dialog.querySelectorAll('[data-close-refresh]').forEach(function(el){el.addEventListener('click',close);});
+  dialog.addEventListener('cancel',function(){input.value='';});
+  document.querySelector('[data-forget-refresh]').addEventListener('click',function(){
+    token='';input.value='';remember.checked=false;remove(tokenKey);
+    message('已清除本标签页的更新授权。正在运行的后台任务会继续完成。',false);
+  });
+  document.querySelector('[data-reload-page]').addEventListener('click',function(){window.location.reload();});
+  var savedToken=load(tokenKey);
+  if(savedToken){token=savedToken;remember.checked=true;}
+  var note=load(noteKey);
+  if(note){message(note,false);remove(noteKey);}
+  try{
+    var pending=JSON.parse(load(stateKey)||'null');
+    if(pending&&Number.isSafeInteger(pending.runId)&&Date.now()-pending.startedAt<35*60*1000)run(pending.runId);
+    else remove(stateKey);
+  }catch(e){remove(stateKey);}
+})();
 </script></body></html>

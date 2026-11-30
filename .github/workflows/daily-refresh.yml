@@ -1,4 +1,5 @@
 name: 每日自动刷新国家队ETF报表
+run-name: ${{ inputs.request_id && format('网页更新 {0}', inputs.request_id) || '每日自动刷新国家队ETF报表' }}
 
 on:
   push:
@@ -23,6 +24,10 @@ on:
         description: 先联网采集新数据（关闭则直接发布仓库中已有报表）
         type: boolean
         default: true
+      request_id:
+        description: 网页更新请求编号（网页自动填写，手动运行可留空）
+        type: string
+        default: ''
 
 permissions:
   contents: write
@@ -55,9 +60,18 @@ jobs:
       - name: 验证计算与交易日逻辑
         run: python -m unittest discover -s tests -v
 
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: 验证网页更新授权、去重和发布确认
+        run: node --test tests/test_refresh_client.cjs tests/test_refresh_ui.cjs
+
       - name: 运行刷新脚本(拉份额/净值/K线, 计算净买卖, 生成报表)
         if: github.event_name != 'push' && (github.event_name != 'workflow_dispatch' || inputs.refresh_data)
-        run: python refresh.py
+        run: |
+          python refresh.py
+          python refresh_status.py
 
       - name: 提交生成报表及份额、净值、K线缓存
         if: github.event_name != 'push' && (github.event_name != 'workflow_dispatch' || inputs.refresh_data)
