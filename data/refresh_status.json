@@ -1,0 +1,1 @@
+{"schema_version":1,"run_id":"46442147665","completed_at":"2026-11-30T22:45:40+08:00","data_asof":"20261127","expected_date":"20261130","is_stale":true,"covered":34,"expected":34,"fingerprint":"cce4a20fbe5d2e11920c269a7514eb7f84f8e16600c8daa1b714f0740eea065a","message":"采集和发布已完成，可计算数据日期为2026-11-27，覆盖34/34。尚未取得更新交易日的完整同步数据，日期可能保持不变。"}
