@@ -62,14 +62,14 @@
     "failures": 0,
     "changed_records": 35894
   },
-  "snapshot_fingerprint": "68902b3cf3630f63ffad6681057159fd194ceaeece4375c4bd9cd1f2e9a8e48c",
+  "snapshot_fingerprint": "92f61394b4dab3c61e4a9a65d5b1f53c390ac47975c1d035ebd1adf0d8dd91cc",
   "input_sha256": {
     "config/universe.json": "0b585ffe024c7dda72b10270f9c687d2e3a0b173b5f296616e70dd7cca0cae5a",
     "config/events.json": "db5114221f17e827ff297da1b5bc9be7a0dd29730e02fe397ca8b8034513459f",
     "config/anchors.json": "b1c91ae21bbfc72febb65a61e37a07282495bbf8e0306f4d4c8a36d399f4e215",
     "config/control_reviews.json": "f80a3677d5bd36d4956d6cfbfe9aab068f59fc993d51be30ccb11dce88916325",
     "_etf_shares_cache.json": "47d26368331f0ef5d9c438f320a4cbc4084fb1ee7c1aa14dbacb205c0bca77cf",
-    "_nav_cache.json": "21c89cc49abee2f641bbd005356f2888b81f4183fdfbd650cd1f47277c977e1d",
+    "_nav_cache.json": "b8579cf4c7be615f28d079a94f23e83f7d66ab3297a67a956050ce9b9023052b",
     "_kline_cache.json": "026ec258fda8d4c5b6ce61120b6a7488ca904dce4c96da9dec2617281b777c63",
     "calculations.py": "3936e647519cc6906cb7ea535afeb95673b70efb4f6b40b1e8bffeaf071557ff",
     "compute.py": "aae27cd86cfdbfb2ba8f3321b4d42e7f9e53f248ac1293ae4ab7a79420e1c8e6",
