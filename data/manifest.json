@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "data_asof": "20261130",
+  "data_asof": "20261201",
   "universe_version": "2026-11-14",
   "vintage": "latest_revised",
   "point_in_time_backtest_ready": false,
   "missing_values": "empty CSV fields; never interpreted as zero",
   "files": {
     "daily_etf.csv": {
-      "rows": 43622,
-      "sha256": "4e7c75829a7754be408148dc06d397922ec1968d9be2f2b2524957c3f56ef80b"
+      "rows": 43656,
+      "sha256": "7cb81aa91965518c98483f88a3b1fe7e7e7e989036da524f9e7583fd031450b2"
     },
     "daily_categories.csv": {
-      "rows": 15396,
-      "sha256": "5929940b63d708ad14f3a89a911206097930a6a9529d4b926ba33320499f6193"
+      "rows": 15408,
+      "sha256": "64e812603f04b6e0e2c68dbd1afe83bad0613069590b6d9d038d762d0f3c9095"
     },
     "daily_indices.csv": {
-      "rows": 16679,
-      "sha256": "3bbeca61edd32a030dbb2de5757ee224640eb3bd0c9eb4b772c1f178cc0ff7f6"
+      "rows": 16692,
+      "sha256": "140a5fa8076123118ae316ab1439fff44da375fbe18034dedaaaf7d605c89800"
     },
     "attribution_daily.csv": {
-      "rows": 33358,
-      "sha256": "fef9c147f20699a36d2b36f6c7089b1c234b68eb52234b189d0690e7076a5db7"
+      "rows": 33384,
+      "sha256": "480f770960ee4e507a4307ec9d1867ed6019cbf84a892e60e037e6d53744b07f"
     },
     "control_reviews.csv": {
       "rows": 8,
@@ -31,15 +31,15 @@
       "sha256": "b817ae6ab54f5882db39a26277fe0113da613b98d70713e17eb38cb416ab131f"
     },
     "holding_bounds.csv": {
-      "rows": 301,
-      "sha256": "1a77b281521656787f52b6519af947df25be5f2f12ab59f478900a17f55a4ba5"
+      "rows": 302,
+      "sha256": "193e62d1ec2fadbed4efacdedd7853ef791c1b833aa88abbce24866f8e81541f"
     },
     "features_daily.csv": {
-      "rows": 34641,
-      "sha256": "d5ef54ecdb0aa5d6da4e93ef4715840898e715a8214bd5d49b9efb3349eadfe7"
+      "rows": 34668,
+      "sha256": "d3367786de242f8ced4e91d71133bdfe00983fa168d295d32ca542f39d07e22e"
     },
     "features_latest.json": {
-      "sha256": "bda13a5184b5a9f5f06451911c0340099230aaaa093002680701ad0a090fa162"
+      "sha256": "57478ffbccaf3918f5a76ea9bfc6767af066d762e49cfa7a4a4666483e05740b"
     }
   },
   "history_verification": {
@@ -62,15 +62,15 @@
     "failures": 0,
     "changed_records": 35894
   },
-  "snapshot_fingerprint": "92f61394b4dab3c61e4a9a65d5b1f53c390ac47975c1d035ebd1adf0d8dd91cc",
+  "snapshot_fingerprint": "17074c93147df05bcbd0da654365b7b2b82099c075bf771ecc2955a0741e686d",
   "input_sha256": {
     "config/universe.json": "0b585ffe024c7dda72b10270f9c687d2e3a0b173b5f296616e70dd7cca0cae5a",
     "config/events.json": "db5114221f17e827ff297da1b5bc9be7a0dd29730e02fe397ca8b8034513459f",
     "config/anchors.json": "b1c91ae21bbfc72febb65a61e37a07282495bbf8e0306f4d4c8a36d399f4e215",
     "config/control_reviews.json": "f80a3677d5bd36d4956d6cfbfe9aab068f59fc993d51be30ccb11dce88916325",
-    "_etf_shares_cache.json": "47d26368331f0ef5d9c438f320a4cbc4084fb1ee7c1aa14dbacb205c0bca77cf",
-    "_nav_cache.json": "b8579cf4c7be615f28d079a94f23e83f7d66ab3297a67a956050ce9b9023052b",
-    "_kline_cache.json": "026ec258fda8d4c5b6ce61120b6a7488ca904dce4c96da9dec2617281b777c63",
+    "_etf_shares_cache.json": "c064b472054a9ef844e7695d2612c40517a3dfaaf3076007d02516364fe55aa0",
+    "_nav_cache.json": "3ad6d466e9be9762049ac45f5093fb83bb29aca16b726fe0348fc12d779f6080",
+    "_kline_cache.json": "3d456807e929b6215cfeb0effd23a62b679721dadd16cef1bf2e815674a07f28",
     "calculations.py": "3936e647519cc6906cb7ea535afeb95673b70efb4f6b40b1e8bffeaf071557ff",
     "compute.py": "aae27cd86cfdbfb2ba8f3321b4d42e7f9e53f248ac1293ae4ab7a79420e1c8e6",
     "attribution.py": "48ee6043337440a366ac98ac81f01093ad28c086b7bd0c5b615ee8a6d46e504c",
