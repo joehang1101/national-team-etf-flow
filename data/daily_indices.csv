@@ -16691,3 +16691,16 @@
 2026-12-01,中证800,4491.29,False,market_cache_or_live,False
 2026-12-01,中证A500,4905.02,False,market_cache_or_live,False
 2026-12-01,MSCI中国A50,0.946,True,market_cache_or_live,False
+2026-12-02,中证全指,5073.08,False,market_cache_or_live,False
+2026-12-02,沪深300,4076.09,False,market_cache_or_live,False
+2026-12-02,上证50,2839.0,False,market_cache_or_live,False
+2026-12-02,中证500,6572.84,False,market_cache_or_live,False
+2026-12-02,中证1000,6281.69,False,market_cache_or_live,False
+2026-12-02,创业板,2484.3,False,market_cache_or_live,False
+2026-12-02,科创板50,1397.74,False,market_cache_or_live,False
+2026-12-02,上证180,9189.08,False,market_cache_or_live,False
+2026-12-02,上证180金融,5626.55,False,market_cache_or_live,False
+2026-12-02,深证100,4679.89,False,market_cache_or_live,False
+2026-12-02,中证800,4500.01,False,market_cache_or_live,False
+2026-12-02,中证A500,4911.48,False,market_cache_or_live,False
+2026-12-02,MSCI中国A50,0.946,True,market_cache_or_live,False
